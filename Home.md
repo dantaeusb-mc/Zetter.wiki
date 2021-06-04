@@ -28,6 +28,8 @@ _You can also use CMYK_
 
 ![Canvas Combination](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/framing.png)
 
+_(Original picture made by Syndane on pixilart)_
+
 ### Interaction:
 
 Right click canvas on easel to put canvas on easel
