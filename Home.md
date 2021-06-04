@@ -18,6 +18,14 @@ Welcome to the Zetter wiki!
 
 ![Canvas Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/canvas.png)
 
+**Artist table**
+
+![Canvas Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/artist_table.png)
+
+### Framing an image:
+
+![Canvas Combination](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/custom_painting.png)
+
 ### Interaction:
 
 Right click canvas on easel to put canvas on easel
