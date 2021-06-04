@@ -10,6 +10,8 @@ Welcome to the Zetter wiki!
 
 ![Paints Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/paints.png)
 
+_You can also use CMYK_
+
 **Palette**
 
 ![Palette Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/palette.png)
@@ -22,9 +24,9 @@ Welcome to the Zetter wiki!
 
 ![Canvas Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/artist_table.png)
 
-### Framing an image:
+### Framing an image to use on walls:
 
-![Canvas Combination](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/custom_painting.png)
+![Canvas Combination](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/framing.png)
 
 ### Interaction:
 
@@ -36,4 +38,4 @@ Palette saves your colors, you can repair it or use multiple
 
 Shift + right click to grab canvas from easel
 
-Right click canvas on wall to put painting on wall
+Right click framed painting on wall to put painting on it
