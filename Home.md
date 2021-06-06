@@ -42,11 +42,20 @@ _You can also use CMYK_
 
 _(Original picture made by Syndane on pixilart)_
 
-You can use any vanilla type of wood, and you'll get different frames depending on what type of wood was used.
-You can also use golden nugget instead of iron.
+On top there are two slots for frame crafting: use them for wood and metal nugget. Notes about frames:
 
-Using golden nugget in craft will add special visible nameplate to the frame, and
-any player will be able to know the picture's name and author by right-clicking it.
+* You can use any vanilla type of wood, and you'll get different frames depending on what type of wood was used.
+* You can also use golden nugget instead of iron.
+
+_Using golden nugget in craft will add special visible nameplate to the frame, and
+any player will be able to know the picture's name and author by right-clicking it._
+
+In the center on left, you can place your canvases and preview combined picture, that will appear on right when loaded.
+
+Below canvas combination grid, you can see a text field, which will be used to give your painting a name.
+
+When you're done with setting up your painting, press a button next to the text field and
+grab your painting from the slot next to it!
 
 ### Interaction:
 
