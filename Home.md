@@ -24,11 +24,6 @@ _You can also use CMYK_
 
 ![Canvas Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/artist_table.png)
 
-You can use any vanilla type of wood, and you can use golden nugget instead of iron!
-
-Using golden nugget in craft will add special visible nameplate to the frame, and
-any player will be able to know the picture's name and author by right-clicking it.
-
 ### Painting:
 
 * While holding canvas in main hand, press right click on easel to put canvas on easel;
@@ -47,7 +42,11 @@ any player will be able to know the picture's name and author by right-clicking 
 
 _(Original picture made by Syndane on pixilart)_
 
-You can use any type of wood, and you'll get different frames depending on what type of wood was used.
+You can use any vanilla type of wood, and you'll get different frames depending on what type of wood was used.
+You can also use golden nugget instead of iron.
+
+Using golden nugget in craft will add special visible nameplate to the frame, and
+any player will be able to know the picture's name and author by right-clicking it.
 
 ### Interaction:
 
