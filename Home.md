@@ -39,7 +39,7 @@ any player will be able to know the picture's name and author by right-clicking 
 
 * While holding canvas in main hand, press right click on easel to put canvas on easel;
 * Put your palette anywhere in hotbar slots;
-* The right click the easel with your canvas;
+* Right-click the easel with your canvas;
 * Move your palette from hotbar to the palette slot;
 
 ![Palette Usage](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/palette_usage.png)
