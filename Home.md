@@ -55,7 +55,7 @@ _(Original picture made by Syndane on pixilart)_
 
 In the on the left edge, you can place your canvases and preview combined picture, that will appear next to it right when loaded.
 
-Below the canvas combination grid you can see a text field, which will be used to give your painting a name.
+Below the canvas combination grid you can see a text field, which can be used to give your painting a name.
 
 When you're done with setting up your painting, grab your painting from the slot next to it!
 
