@@ -28,7 +28,7 @@ _You can also use CMYK_
 
 ![Basic Frame Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/craft_basic_frame.png)
 
-* You can use any vanilla type of wood, and you'll get different frames depending on what type of wood was used.
+You can use any vanilla type of wood, and you'll get different frames depending on what type of wood was used.
 
 ![Frame with Plate Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/craft_plated_frame.png)
 
