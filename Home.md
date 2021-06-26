@@ -22,7 +22,7 @@ _You can also use CMYK_
 
 **Artist table**
 
-![Canvas Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/artist_table.png)
+![Artist Table Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/artist_table_craft.png)
 
 **Frames**
 
@@ -49,7 +49,7 @@ any player will be able to know the picture's name and author by right-clicking 
 
 ### Create painting by signing and optionally combining canvases:
 
-![Canvas Combination](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/framing.png)
+![Canvas Combination](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/artist_table.png)
 
 _(Original picture made by Syndane on pixilart)_
 
