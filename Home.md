@@ -24,6 +24,17 @@ _You can also use CMYK_
 
 ![Canvas Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/artist_table.png)
 
+**Frames**
+
+![Basic Frame Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/craft_basic_frame.png)
+
+* You can use any vanilla type of wood, and you'll get different frames depending on what type of wood was used.
+
+![Frame with Plate Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/craft_plated_frame.png)
+
+Using golden nugget in craft will add a special visible nameplate to the frame, and
+any player will be able to know the picture's name and author by right-clicking it.
+
 ### Painting:
 
 * While holding canvas in main hand, press right click on easel to put canvas on easel;
@@ -36,26 +47,28 @@ _You can also use CMYK_
 * Start drawing! You can use one palette on multiple canvases in order to keep your colors consistent; or you can use multiple palettes if 14 colors is not enough for you;
 * Shift + right click to grab canvas from easel when you're done.
 
-### Framing an image to use on walls:
+### Create painting by signing and optionally combining canvases:
 
 ![Canvas Combination](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/framing.png)
 
 _(Original picture made by Syndane on pixilart)_
 
-On top there are two slots for frame crafting: use them for wood and metal nugget. Notes about frames:
+In the on the left edge, you can place your canvases and preview combined picture, that will appear next to it right when loaded.
 
-* You can use any vanilla type of wood, and you'll get different frames depending on what type of wood was used.
-* You can also use golden nugget instead of iron.
+Below the canvas combination grid you can see a text field, which will be used to give your painting a name.
 
-_Using golden nugget in craft will add special visible nameplate to the frame, and
-any player will be able to know the picture's name and author by right-clicking it._
+When you're done with setting up your painting, grab your painting from the slot next to it!
 
-In the center on left, you can place your canvases and preview combined picture, that will appear on right when loaded.
+### Framing an image to use on walls:
 
-Below canvas combination grid, you can see a text field, which will be used to give your painting a name.
+![Framing Painting](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/framing_craft.png)
 
-When you're done with setting up your painting, press a button next to the text field and
-grab your painting from the slot next to it!
+Just combine painting and frame together to get a framed painting.
+
+![Un-framing Painting](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/unframing_craft.png)
+
+In case you don't like the frame anymore, or just changed the look of your pretty interior, you can always take
+painting back from frame by placing it in inventory grid. Don't worry, frame is not lost!
 
 ### Interaction:
 
