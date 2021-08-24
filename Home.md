@@ -35,6 +35,23 @@ You can use any vanilla type of wood, and you'll get different frames depending 
 Using golden nugget in craft will add a special visible nameplate to the frame, and
 any player will be able to know the picture's name and author by right-clicking it.
 
+**Special frames**
+
+![Bezel-less Iron Frame Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/iron_frame_craft.png)
+
+This frame doesn't have thick bezels around your painting, so you can put several of those one next to
+another o create a huge painting, more than 4x4 or just get rid of bezels. It's 1px thick, as vanilla
+painting is.
+
+![Golden Frame Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/gold_frame_craft.png)
+
+This is golden frame, which is much thicker than others and luxury look. It has inlaid emeralds which
+are required for crafting. Doesn't have a nameplate by default, see below;
+
+![Golden Frame Craft](https://github.com/dantaeusb-mc/Zetter/raw/master/wiki/gold_frame_plated_craft.png)
+
+Adds a nameplate to the golden frame
+
 ### Painting:
 
 * While holding canvas in main hand, press right click on easel to put canvas on easel;
